@@ -1,0 +1,12 @@
+# Build outputs
+server
+build/
+*.o
+
+# Python test cache
+__pycache__/
+*.pyc
+
+# Logs & OS files
+*.log
+.DS_Store
